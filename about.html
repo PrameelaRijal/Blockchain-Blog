@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — BitBlitz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">BB</div>
+      <div class="logo-text">BITBLITZ</div>
+    </a>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="news.html">News</a>
+      <a href="register.html" class="highlight-cta">Register</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container about-page">
+
+  <h1>How Blockchain Works</h1>
+
+  <!-- ========================================================= -->
+  <!-- ROW 1 — IMAGE LEFT + ARCHITECTURE EXPLAINED ON THE RIGHT -->
+  <!-- ========================================================= -->
+  <section class="row-1 layout-flex">
+
+    <div class="img-box">
+      <img src="block-1.png" alt="Blockchain diagram">
+    </div>
+
+    <div class="arch-box">
+      <h2>Architecture Explained</h2>
+
+      <ul>
+        <li><strong>Previous Block Hash</strong> — links the block to the older one securely.</li>
+        <li><strong>Timestamp</strong> — shows when the block was created.</li>
+        <li><strong>Nonce</strong> — number used for mining in Proof of Work.</li>
+        <li><strong>Merkle Root</strong> — fingerprint of all transactions in the block.</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- ROW 2 — TWO BOXES SIDE BY SIDE (NO OVERLAP)              -->
+  <!-- ========================================================= -->
+  <section class="row-2 layout-flex">
+
+    <div class="left-box">
+      <h2>How a new block is added</h2>
+      <ol>
+        <li>Transactions are broadcast to nodes.</li>
+        <li>Validators/miners select them and form a block.</li>
+        <li>The new block gets linked to the previous one via hash.</li>
+        <li>All nodes verify and add it to their chain copy.</li>
+      </ol>
+    </div>
+
+    <div class="right-box">
+      <h2>Why the links protect the history</h2>
+      <p>
+        If even one block is changed, its hash changes immediately.  
+        Because every block depends on the previous hash, the whole chain breaks.  
+        Fixing it would require re-mining the entire chain — impossible.  
+        This makes blockchain tamper-evident and secure.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- ROW 3 — FULL WIDTH EXAMPLE SECTION                       -->
+  <!-- ========================================================= -->
+  <section class="row-3 full-width">
+    <h2>Example — Simple Illustration</h2>
+
+    <p>
+      Alice sends Bob 5 tokens. The transaction is shared with the network.
+      Miners validate it and include it in a block. Once the block is added,
+      if anyone tries to modify that transaction later, the block hash changes,
+      breaking the chain. This exposes tampering immediately and ensures trust.
+    </p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© <span id="year-2"></span> BitBlitz — Educating about blockchain.</div>
+  </div>
+</footer>
+
+</body>
+</html>

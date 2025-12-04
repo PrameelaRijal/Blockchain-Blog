@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BitBlitz — Blockchain Blog</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">BB</div>
+        <div class="logo-text">BITBLITZ</div>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="news.html">News</a>
+        <a href="register.html" class="highlight-cta">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section class="hero">
+      <div class="hero-content">
+        <h1>What is Blockchain?</h1>
+        <p class="lead">
+          Blockchain is a distributed, tamper-evident ledger that records transactions across many computers so that no single party can alter a past record undetected. It's the foundational technology behind cryptocurrencies and is useful anywhere trust, transparency and integrity matter.
+        </p>
+        <ul class="hero-points">
+          <li><strong>Decentralized:</strong> No single central authority controls the ledger.</li>
+          <li><strong>Immutable:</strong> Once recorded, data is cryptographically linked and hard to change.</li>
+          <li><strong>Transparent:</strong> Participants can verify and audit transactions.</li>
+          <li><strong>Programmable:</strong> Smart contracts automate agreements.</li>
+        </ul>
+        <a href="about.html" class="btn">Learn how it works →</a>
+      </div>
+      <div class="hero-side">
+        <img class="home-arch-img" src="block-1.png" alt="Blockchain architecture diagram" />
+        <p class="caption">High-level blockchain architecture — see About page for full explanation.</p>
+      </div>
+    </section>
+
+    <section class="features">
+      <article class="feature-card">
+        <h3>Use Cases</h3>
+        <p>Supply chain provenance, decentralized finance (DeFi), digital identity, voting systems, and secure record-keeping.</p>
+      </article>
+
+      <article class="feature-card">
+        <h3>Why it matters</h3>
+        <p>Reduces fraud, increases auditability, and enables new business models by removing centralized intermediaries.</p>
+      </article>
+
+      <article class="feature-card">
+        <h3>Getting started</h3>
+        <p>Learn the basics of cryptography, consensus algorithms, and how transactions are packaged into blocks.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> BitBlitz — Educating about blockchain.</div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
